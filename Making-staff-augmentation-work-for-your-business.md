@@ -1,6 +1,6 @@
 In continuation to the blog on ‘What’s Staff Augmentation?’, how it compares to other project delivery models and business benefits, this piece is centered around ironing issues out and making staff augmentation work for your business.
 
-While staff augmentation can be a great way to improve your team’s skill set and cost savings, execution is the most important part. 3dotDigital, one of the trusted technology companies offering staff augmentation services to businesses in Australia, New Zealand and Oceania has outlined how you can ensure this model is successful for your company.
+While [staff augmentation](https://3dot.digital/staff-augmentation/) can be a great way to improve your team’s skill set and cost savings, execution is the most important part. 3dotDigital, one of the trusted technology companies offering staff augmentation services to businesses in Australia, New Zealand and Oceania has outlined how you can ensure this model is successful for your company.
 
 Works optimally for one-time projects: 
 
